@@ -1,0 +1,2 @@
+# No third-party dependencies — Python 3.9+ standard library only.
+# Ollama itself is a separate local server (MIT): https://ollama.com
