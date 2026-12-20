@@ -1,0 +1,13 @@
+Local AI Chat Client
+Original application code by Ammar, MIT License (see LICENSE).
+
+This project uses Ollama, licensed under the MIT License.
+Ollama is not bundled or copied here; the client calls its public local
+HTTP API (/api/chat, /api/generate, /api/tags) on a server the user runs.
+
+Upstream project: Ollama (github, ollama/ollama)
+License reference: https://pkg.go.dev/github.com/ollama/ollama@v0.1.48?tab=licenses
+Install Ollama separately from its official site (ollama.com).
+
+Model weights pulled through Ollama are covered by their own licenses;
+see each model's card.
