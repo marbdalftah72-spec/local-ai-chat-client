@@ -167,3 +167,31 @@ budgets, JSON round-trips (including Arabic text), and the CLI in demo mode.
   official Ollama site.
 - Model weights you pull with Ollama carry their own licenses — check the
   model card before commercial use.
+
+
+---
+
+## Project identity
+
+<p align="center">
+  <img src="assets/logo.svg" alt="Local AI Chat Client logo" width="160" />
+</p>
+
+The logo shows a chat bubble with a terminal prompt and an amber
+localhost node badge: a conversation driven from your own terminal,
+with the model running on your own machine. Full identity notes,
+usage rules, and badge set are in
+[`docs/LOGO_AND_IDENTITY.md`](docs/LOGO_AND_IDENTITY.md).
+
+[![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org)
+[![Ollama](https://img.shields.io/badge/Ollama-localhost-000000?style=for-the-badge&logo=ollama&logoColor=white)](https://ollama.com)
+[![Tests](https://img.shields.io/badge/Tests-33%20passing-brightgreen?style=for-the-badge&logo=pytest&logoColor=white)](tests/)
+[![GitHub](https://img.shields.io/badge/GitHub-marbdalftah72--spec-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/marbdalftah72-spec)
+
+<a href="https://www.linkedin.com/in/ammar-abdelfattah-ai/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" height="40" /></a>
+<a href="https://github.com/marbdalftah72-spec"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" height="40" /></a>
+<a href="https://www.python.org"><img src="https://skillicons.dev/icons?i=python" alt="Python" height="40" /></a>
+
+Built by **Ammar** — AI engineer, Egypt.
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) ·
+[GitHub](https://github.com/marbdalftah72-spec)
