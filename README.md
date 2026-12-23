@@ -7,7 +7,7 @@ running **on your own machine** through [Ollama](https://ollama.com) — no API
 key, no cloud account, and your prompts never leave `localhost`.
 
 Built by **Ammar Studio** — AI engineering student, Egypt.
-[LinkedIn](https://www.linkedin.com/in/ammar-abdelfttah-4279b0325/) · [GitHub](https://github.com/marbdalftah72-spec)
+[LinkedIn](https://www.linkedin.com/in/ammar-abdelfattah-ai/) · [GitHub](https://github.com/marbdalftah72-spec)
 
 Original application code by **Ammar**, built on Ollama's public HTTP API.
 Ollama is MIT-licensed (see `NOTICE.txt` for attribution); no upstream code
